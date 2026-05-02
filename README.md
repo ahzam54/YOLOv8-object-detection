@@ -6,7 +6,7 @@ A real-time object detection project using **YOLOv8** and **OpenCV**, capable of
 
 ## 📸 Demo
 
-> Live demo on Hugging Face Spaces 👉 [**Try it here**](https://huggingface.co/spaces/YOUR_USERNAME/yolov8-object-detection)
+> Live demo on Hugging Face Spaces 👉 [**Try it here**](https://huggingface.co/spaces/Ahzan001/yolov8-object-detection)
 
 ---
 
@@ -104,4 +104,5 @@ Key dependencies (see `requirements.txt` for full list):
 
 ## 🤝 Connect
 
-Made by **[Your Name]** — [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
+Made by **[Ahzan Imam]** — [LinkedIn](https://www.linkedin.com/in/ahzan-imam/) · [GitHub](https://github.com/ahzam54
+)
